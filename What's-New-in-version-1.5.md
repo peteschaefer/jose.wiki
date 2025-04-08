@@ -52,7 +52,7 @@ If you have a more powerful setup, you should use that one!
 
 #### 5. Eval Bar and Eval Graph ####
 
-![Screenshot 2025-01-15 140615.png](images/eval-bar.png)
+<img src="images/eval-bar.png" width=50% height=50%>
 
 ---
 
@@ -60,7 +60,7 @@ If you have a more powerful setup, you should use that one!
 
 * show best moves while analysing (not during engine play)
 
-![Screenshot 2025-01-15 140657.png](images/arrows.png)
+<img src="images/arrows.png" width="60%" height="60%">
 
 ---
 
@@ -116,7 +116,7 @@ This is a handy feature to play a set of training games from a specific opening 
 * improves editing and printing of **annotation symbols** (NAGs)
 * just unzip the patch file on top of 1.5.2
 
-![Annotations](images/annotations.png){width=50%}
+<img src="images/annotations.png" width=60% height=60%>
 
 ##### Service Pack 1.5.4 #####
 * comes with a new set of tool icons (those gifs from the 2000's have had their day ;)
