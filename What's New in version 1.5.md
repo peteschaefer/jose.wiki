@@ -1,0 +1,132 @@
+> The most recent release was in 2006. This project has been lying dormant for almost 20 years. Sorry guys, I've been busy. 
+>
+> The GUI looks a bit old-fashioned in some corners, but the functionality is all there. What I like most are the editing and printing capabilities.
+>
+> Now there's new stuff to come:
+
+#### 1. Stockfish and Leela Chess Zero bundled ####
+
+* for play and analysis
+* any other UCI-compatible engine can be plugged-in, as usual.
+* bundled Lc0 is meant for minimal hardware requirements. <br/>
+If you have a more powerful setup, you should use that one! 
+(see [Installation Notes](Installation Notes))
+
+---
+
+#### 2. WDL and other Leela scores ####
+
+* supports Win-Draw-Lose scores for both Leela and Stockfish
+* supports all the Leela score types (win percentage, Q, WDL_mu, etc.)
+* prints a ton of Leela diagnostics (Q,N,V, etc.)
+
+<img src="images/PV.png" style="width:100%;"/>
+
+---
+
+#### 3. Node-restricted search ####
+
+* perform engine searches with fixed time, fixed depth, fixed node count. 
+* and, as before, with flexible time controls.
+
+* press F9 (Edit / Options), select 'Engine' tab to edit all the engine settings.
+* also have a look at the 'Opening Books' tab; you can have the engine play with, or without, Polyglot books
+
+![Search Control](https://bitbucket.org/repo/e79GLRq/images/397415276-Screenshot%202025-01-15%20135907.png){width=50%}
+
+---
+
+#### 4. Lichess Opening Explorer ####
+
+* use the Lichess database as an online Opening Book
+  (in addition to Polyglot opening books on your on hard disk)
+
+<img src="images/Lichess.png"/>
+
+* it is not enabled by default: go to Edit, Options (F9), 'Opening Books' tab, check 'Lichess Opening Explorer'.
+* push the analysis button ![Bildschirmfoto vom 2025-01-21 08-44-06.png](https://bitbucket.org/repo/e79GLRq/images/4256711390-Bildschirmfoto%20vom%202025-01-21%2008-44-06.png). During the opening phase, the button toggles between opening book and engine analysis.
+* top games are listed for popular variations. Click to download the game.
+* color transpositions are detected 
+
+---
+
+#### 5. Eval Bar and Eval Graph ####
+
+![Screenshot 2025-01-15 140615.png](https://bitbucket.org/repo/e79GLRq/images/799358692-Screenshot%202025-01-15%20140615.png)
+
+---
+
+#### 6. Analysis arrows ####
+
+* show best moves while analysing (not during engine play)
+
+![Screenshot 2025-01-15 140657.png](https://bitbucket.org/repo/e79GLRq/images/1766497567-Screenshot%202025-01-15%20140657.png)
+
+---
+
+#### 7. Threat Analysis / Null Moves
+
+You might know this feature from other chess analysis programs. Of course, it is not allowed
+to make a "pass" move in a regular game. But in analysis variations, it is a useful device to analyse a position from
+the oponent's point of view.
+
+* push the Threat Analysis button ![Threat Analysis](images/bolt.png)
+* inserts a new variation with a "null" move
+
+![Thread Analysis](images/threat.png)
+
+* "..." indicates a skipped move, or "null" move
+* the delta icon means "with the idea", or "threatens"
+* any number of null moves may be inserted, like so:
+
+![Thread Analysis](images/threat2.png)
+
+
+
+---
+
+#### 8. "New Game from here" ####
+
+* starts a new game from the current position. 
+This is a handy feature to play a set of training games from a specific opening variation.
+
+
+#### 9. Connect to Chessnut Air, Air+, Pro electronic boards ####
+
+* only on Windows, and only with a USB cable. Bluetooth is not yet reliably supported.
+* board orientation is detected automatically (as long as h1 is a light square ;)
+* take back allowed
+* take-take sequences detected
+
+---
+
+##### Service Release 1.5.1 #####
+
+* improves looks on high-resolution screens
+* upgrades a lot of stuff under the hood (64-bit binaries)
+
+##### Service Release 1.5.2 #####
+
+* fixes database bugs
+* Repair Tool to **fix** crashed databases
+* better integration of **Lichess Opening Explorer**
+* some gui improvements: variation display, hint button, etc.
+
+##### Service Pack 1.5.3 #####
+* improves editing and printing of **annotation symbols** (NAGs)
+* just unzip the patch file on top of 1.5.2
+
+![Annotations](images/annotations.png){width=50%}
+
+##### Service Pack 1.5.4 #####
+* comes with a new set of tool icons (those gifs from the 2000's have had their day ;)
+
+##### Service Pack 1.5.5 #####
+* GUI overhaul, thanks to [FlatLaf](https://www.formdev.com/flatlaf/).
+* customizable colors and styles. See [UI Themes](FlatLaf)
+* dark mode
+
+
+##### Outlook 1.5.6 #####
+* trying to implement Undo in the game editor
+* (simplify printing workflow?)
