@@ -32,7 +32,7 @@ If you have a more powerful setup, you should use that one!
 * press F9 (Edit / Options), select 'Engine' tab to edit all the engine settings.
 * also have a look at the 'Opening Books' tab; you can have the engine play with, or without, Polyglot books
 
-![Search Control](https://bitbucket.org/repo/e79GLRq/images/397415276-Screenshot%202025-01-15%20135907.png){width=50%}
+![Search Control](images/search.png){width=50%}
 
 ---
 
@@ -44,7 +44,7 @@ If you have a more powerful setup, you should use that one!
 <img src="images/Lichess.png"/>
 
 * it is not enabled by default: go to Edit, Options (F9), 'Opening Books' tab, check 'Lichess Opening Explorer'.
-* push the analysis button ![Bildschirmfoto vom 2025-01-21 08-44-06.png](https://bitbucket.org/repo/e79GLRq/images/4256711390-Bildschirmfoto%20vom%202025-01-21%2008-44-06.png). During the opening phase, the button toggles between opening book and engine analysis.
+* push the analysis button ![Bildschirmfoto vom 2025-01-21 08-44-06.png](images/bolt.png). During the opening phase, the button toggles between opening book and engine analysis.
 * top games are listed for popular variations. Click to download the game.
 * color transpositions are detected 
 
@@ -52,7 +52,7 @@ If you have a more powerful setup, you should use that one!
 
 #### 5. Eval Bar and Eval Graph ####
 
-![Screenshot 2025-01-15 140615.png](https://bitbucket.org/repo/e79GLRq/images/799358692-Screenshot%202025-01-15%20140615.png)
+![Screenshot 2025-01-15 140615.png](images/eval-bar.png)
 
 ---
 
@@ -60,7 +60,7 @@ If you have a more powerful setup, you should use that one!
 
 * show best moves while analysing (not during engine play)
 
-![Screenshot 2025-01-15 140657.png](https://bitbucket.org/repo/e79GLRq/images/1766497567-Screenshot%202025-01-15%20140657.png)
+![Screenshot 2025-01-15 140657.png](images/arrows.png)
 
 ---
 
