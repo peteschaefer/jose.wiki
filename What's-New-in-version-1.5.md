@@ -32,7 +32,7 @@ If you have a more powerful setup, you should use that one!
 * press F9 (Edit / Options), select 'Engine' tab to edit all the engine settings.
 * also have a look at the 'Opening Books' tab; you can have the engine play with, or without, Polyglot books
 
-![Search Control](images/search.png){width=50%}
+![Search Control](images/search.png | width=50%}
 
 ---
 
