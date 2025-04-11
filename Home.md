@@ -1,4 +1,4 @@
-* [josé landing page](https://hrimfaxi.bitbucket.io/jose)
+* [josé landing page](https://peteschaefer.github.io/jose)
 
 * [Installation Notes](Installation%20Notes)
 * [Windows HiDPI](Windows%20HiDPI) trouble shooting
