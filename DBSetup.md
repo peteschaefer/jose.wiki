@@ -5,7 +5,7 @@ To prevent data loss, we recommend making regular backups of that directory.
 Restoring the backup is just a matter of unpacking data files.
 
 Alternatively, you can set up a *real* database server on your local network, or in the cloud.
-This allows you to access your game data from anywhere, or share it with other people.
+This allows you to access your game data from anywhere, or to share it with other people.
 
 Here's how you do it:
 
@@ -45,7 +45,7 @@ Here's how you do it:
 ### Limitations
 
 * expect response times to be slower over the network; browsing through a million games database might not work so well
-  (but it does with a local installation)
+  (it does with a local installation)
 * importing archive files (*.jose) is not possible. Use *.pgn files, or zipped pgn files, instead.
 
 
