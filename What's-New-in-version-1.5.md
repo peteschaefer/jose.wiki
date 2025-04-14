@@ -126,7 +126,10 @@ This is a handy feature to play a set of training games from a specific opening 
 * customizable colors and styles. See [UI Themes](FlatLaf)
 * dark mode
 
+##### Outlok 1.5.6 #####
+* epxert [Database Setup](DBSetup); store your data on the local network, or in the cloud. 
 
-##### Outlook 1.5.6 #####
+
+##### Outlook 1.5.7 #####
 * trying to implement Undo in the game editor
 * (simplify printing workflow?)
