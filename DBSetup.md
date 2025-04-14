@@ -48,7 +48,7 @@ Here's how you do it:
 ### Limitations
 
 * expect response times to be slower over the network; browsing through a million games database might not work so well
-  (it does with a local installation)
+  (it does with a local installation). Use search terms to narrow down result sets.
 * importing archive files (*.jose) is not possible. Use *.pgn files, or zipped pgn files, instead.
 
 
