@@ -18,8 +18,7 @@ Here's how you do it:
   - you might need some admin privileges for setting up network and firewall stuff
 * use a MySQL client tool to create a new, empty database for jose:
   `create database jose`
-* instruct jose to make use of the server
-* edit jose/config/datasources.xml
+* instruct jose to make use of the server: edit the file `jose/config/datasources.xml`
   - look for an entry that starts with `<display-name> MySQL-external</display-name>`
   - you are free to add more configuration entries; just take care to stick to the xml syntax
   - the important piece of information is `<jdbc-url>`
