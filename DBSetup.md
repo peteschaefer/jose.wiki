@@ -1,0 +1,62 @@
+# Database Setup
+
+By default, jose stores game data in the directory `jose/database/mysql/jose`. 
+To prevent data loss, we recommend making regular backups of that directory. 
+Restoring the backup is just a matter of unpacking data files.
+
+Alternatively, you can set up a *real* database server on your local network, or in the cloud.
+This allows you to access your game data from anywhere, or share it with other people.
+
+Here's how you do it:
+
+### In your Local Network
+
+* Download server software from https://www.mysql.com/downloads
+  - Version 8.4 should be a good choice, I suppose.
+  - but jose supports older versions, too (the bundled version is, actually, very, very old :)
+* for installing and running a MySQL server, refer to their instructions  
+  - you might need some admin privileges for setting up network and firewall stuff
+* use a MySQL client tool to create a new, empty database for jose:
+  `create database jose`
+* instruct jose to make use of the server
+* edit jose/config/datasources.xml
+  - look for an entry that starts with `<display-name> MySQL-external</display-name>`
+  - you are free to add more configuration entries; just take care to stick to the xml syntax
+  - the important piece of information is `<jdbc-url>`
+  - edit the url such that it points to the server host, e.g.
+    `jdbc:mysql://192.168.501:3306/jose`
+  - `:3306' refers to the port number the server is listening to
+  - `/jose` is the name of the database schema we created above
+  - edit `user` and `password` below
+* now, restart jose with
+  `jose -db MySQL-external`
+  - jose should connect to the server, and..
+  - ..create an empty set of tables
+* alternatively, set the attribute `<data-source default="true">` to use that server by default
+(* if this feature becomes popular I should add an option to select a database from the gui. In the meantime, use the command line option.)
+
+### In the Cloud
+
+* refer to your cloud provider's instructions for setting up a MySQL database server
+* it's not difficult for, let's say, AWS
+* remember to make port 3306 accesible from outside (for AWS, see Security Groups)
+* follow the instructions above. Configuration setup is similar to the local case.
+* the connection URL might look somethink like this: `jdbc:mysql://database-1.xyzabcdef.eu-central-1.rds.amazonaws.com:3306/jose`
+
+### Limitations
+
+* expect response times to be slower over the network; browsing through a million games database might not work so well
+  (but it does with a local installation)
+* importing archive files (*.jose) is not possible. Use *.pgn files, or zipped pgn files, instead.
+
+
+### Problems ?
+
+* there's the support forum at https://github.com/peteschaefer/jose/discussions 
+* don't hesitate to ask for help
+
+
+
+
+
+
