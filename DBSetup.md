@@ -14,9 +14,10 @@ Here's how you do it:
 * Download server software from https://www.mysql.com/downloads
   - Version 8.4 should be a good choice, I suppose.
   - but jose supports older versions, too (the bundled version is, actually, very, very old :)
+* MariaDB seems to work reliably, too: https://mariadb.com/downloads/
 * for installing and running a MySQL server, refer to their instructions  
   - you might need some admin privileges for setting up network and firewall stuff
-* use a MySQL client tool to create a new, empty database for jose:
+* use a MySQL client tool (mysqladmin) to create a new, empty database for jose: <br>
   `create database jose`
   - don't create any tables, yet
 * instruct jose to make use of the server: edit the file `jose/config/datasources.xml`
@@ -28,18 +29,20 @@ Here's how you do it:
   - `:3306` refers to the port number the server is listening to
   - `/jose` is the name of the database schema we created above
   - edit `user` and `password` below
+* a data source for MariaDB is available. Works just like the one above.
 * now, restart jose with
   `jose -db MySQL-external`
   - jose should connect to the server, and..
-  - ..create an empty set of tables
+  - ..create a fresh set of tables
 * alternatively, set the attribute `<data-source default="true">` to use that server by default
 * switching between databases is just a matter of passing the right name on the command line
 (if this feature becomes popular I should add an option to select a database from the gui.)
 
 ### In the Cloud
 
-* refer to your cloud provider's instructions for setting up a MySQL database server
-* it's not difficult for, let's say, AWS
+* there's a number cheap, even free, MySQL providers. AWS is the most reliable (you guessed it).
+* refer to your cloud provider's instructions for setting up a MySQL database server..
+* ..and an empty database schema
 * remember to make port 3306 accessible from outside (for AWS, see Security Groups)
 * follow the instructions above. Configuration setup is similar to the local case.
 * the connection URL might look somethink like this: <br>
