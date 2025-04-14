@@ -24,7 +24,7 @@ Here's how you do it:
   - the important piece of information is `<jdbc-url>`
   - edit the url such that it points to the server host, e.g.
     `jdbc:mysql://192.168.501:3306/jose`
-  - `:3306' refers to the port number the server is listening to
+  - `:3306` refers to the port number the server is listening to
   - `/jose` is the name of the database schema we created above
   - edit `user` and `password` below
 * now, restart jose with
