@@ -24,7 +24,7 @@ Here's how you do it:
   - you are free to add more configuration entries; just take care to stick to the xml syntax
   - the important piece of information is `<jdbc-url>`
   - edit the url such that it points to the server host, e.g.
-    `jdbc:mysql://192.168.501:3306/jose`
+    `jdbc:mysql://192.168.0.501:3306/jose`
   - `:3306` refers to the port number the server is listening to
   - `/jose` is the name of the database schema we created above
   - edit `user` and `password` below
@@ -42,7 +42,7 @@ Here's how you do it:
 * it's not difficult for, let's say, AWS
 * remember to make port 3306 accesible from outside (for AWS, see Security Groups)
 * follow the instructions above. Configuration setup is similar to the local case.
-* the connection URL might look somethink like this: 
+* the connection URL might look somethink like this: <br>
 `jdbc:mysql://database-1.xyzabcdef.eu-central-1.rds.amazonaws.com:3306/jose`
 
 ### Limitations
