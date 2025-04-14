@@ -40,7 +40,7 @@ Here's how you do it:
 
 * refer to your cloud provider's instructions for setting up a MySQL database server
 * it's not difficult for, let's say, AWS
-* remember to make port 3306 accesible from outside (for AWS, see Security Groups)
+* remember to make port 3306 accessible from outside (for AWS, see Security Groups)
 * follow the instructions above. Configuration setup is similar to the local case.
 * the connection URL might look somethink like this: <br>
 `jdbc:mysql://database-1.xyzabcdef.eu-central-1.rds.amazonaws.com:3306/jose`
