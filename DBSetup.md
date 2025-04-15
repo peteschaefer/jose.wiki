@@ -40,9 +40,9 @@ Here's how you do it:
 
 ### In the Cloud
 
-* there's a number cheap, even free, MySQL providers. AWS is the most reliable (you guessed it).
-* refer to your cloud provider's instructions for setting up a MySQL database server..
-* ..and an empty database schema
+* there's a number of cheap, even free, MySQL hosting providers. AWS shold be the most reliable (you guessed it).
+* refer to your cloud provider's instructions for setting up a MySQL database server
+* then create an empty database schema
 * remember to make port 3306 accessible from outside (for AWS, see Security Groups)
 * follow the instructions above. Configuration setup is similar to the local case.
 * the connection URL might look somethink like this: <br>
