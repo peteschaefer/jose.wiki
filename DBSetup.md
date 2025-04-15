@@ -35,8 +35,8 @@ Here's how you do it:
   - jose should connect to the server, and..
   - ..create a fresh set of tables
 * alternatively, set the attribute `<data-source default="true">` to use that server by default
-* switching between databases is just a matter of passing the right name on the command line
-(if this feature becomes popular I should add an option to select a database from the gui.)
+* switching between databases is simply done by passing the right name on the command line
+  - if this feature becomes popular I should add gui support
 
 ### In the Cloud
 
