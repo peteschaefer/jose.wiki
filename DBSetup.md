@@ -52,8 +52,8 @@ Here's how you do it:
 
 * expect response times to be slower over the network; browsing through a million games database might not work so well
   (it does with a local installation). Use search terms to narrow down result sets.
-* importing archive files (*.jose) is not possible. Use *.pgn files, or zipped pgn files, instead.
-
+* importing and exporting archive files (*.jose) is not possible. Use *.pgn files, or zipped pgn files, instead.
+* Help / Database Repair is not available for external databases
 
 ### Problems ?
 
