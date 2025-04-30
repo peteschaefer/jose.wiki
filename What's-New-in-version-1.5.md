@@ -131,6 +131,7 @@ This is a handy feature to play a set of training games from a specific opening 
 
 ##### Outlook 1.5.7 #####
 * 'relaunch' the [Web App](WebApp).
+* use TrueType fonts in html pages (how I wish that would have been possible in 2005; would have saved me a lot of time).
 
 ##### Outlook 1.5.x #####
 * trying to implement Undo in the game editor
