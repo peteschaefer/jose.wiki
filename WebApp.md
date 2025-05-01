@@ -15,6 +15,29 @@ You may, for instance, use the jose Desktop App to manage files, set up lot's of
 
 ##### Deploying a WAR file
 
+...to a Jakarta server. Simply copy `jose.war` to the in-folder of your server.
+
+Usually ... a `*.war` is meant to be a self-contained thingy. Not so in this case.
+In addition, you need an installation of the jose Desktop. A few bits of information need to be passed through environment variables, like so:
+````
+set jose_workdir=...   # path to the jose Desktop folder, e.g. C:\Program Files\jose, or whichever place you chose>
+set jose_db=MySQL-standalone  # this is the very same database that powers the Desktop App, too
+set jose_db_port=3306  # database port number; useful for connecting from the outside
+set jose_splash=off    # tells the Web App that's it is "headless"
+```` 
+Then just drop in the WAR-File:
+`````
+cp jose.war .../apache-tomcat/.../webapps
+`````
+
+##### Testing
+
+See that everything is running by directing your browser to
+`https://localhost:8080/jose`
+
+Some diagnostic info can be found on `https://localhost:8080/jose/snoop.jsp`
+
+
 ##### Connecting to a different database
 
 By default, the Web App uses the same embedded database that is behind the Desktop App.
