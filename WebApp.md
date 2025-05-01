@@ -1,4 +1,4 @@
-### jose Web App
+### jose, the Web App
 
 Let's you run a jose database in the network and view games using an Internet browser.
 
@@ -9,14 +9,14 @@ The Web App is, in the first place, a showcase for the easy integration of Web t
 You may, for instance, use the jose Desktop App to manage files, set up lot's of style info, then publish the data to the web using the jose Web App.
 
 
-##### Setting up the Web App
+#### Setting up the Web App
 
-####### Using a Docker Container
+##### Using a Docker Container
 
-####### Deploying a WAR file
+##### Deploying a WAR file
 
-####### Connecting to a different database
+##### Connecting to a different database
 
 By default, the Web App uses the same embedded database that is behind the Desktop App.
 If you instead prefer to run your own database server, you are free to do so.
-See Database Setup for more.
+See [Database Setup](DBSetup) for more.
