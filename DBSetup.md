@@ -61,6 +61,7 @@ Alternatively, you may set up a MySQL database of your own:
 * expect response times to be slower over the network; browsing through a million games database might not work so well
   (it does with a local installation). Use search terms to narrow down result sets.
 * importing and exporting archive files (*.jose) is not possible. Use *.pgn files, or zipped pgn files, instead.
+* importing very large files over the Internet is not recommended. Use the upload button of the [Web App](WebApp), instead; it's much more efficient in terms of network bandwidth. And it supports *.jose archives, btw.
 * Help / Database Repair is not available for external databases
 
 ### Problems ?
