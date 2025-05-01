@@ -9,6 +9,14 @@ This allows you to access your game data from anywhere, or to share it with othe
 
 Here's how you do it:
 
+### Using the jose Web App
+
+The easiest way to run a stand-alone database is using the jose [Web App](WebApp). See their documentation on how to set it up in your local network, or in the cloud.
+
+Once you have the Web App running, make the database port (usually 3306) public and follow the instructions below.
+
+Alternatively, you may set up a MySQL database of your own:
+
 ### In your Local Network
 
 * Download server software from https://www.mysql.com/downloads
