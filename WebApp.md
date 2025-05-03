@@ -8,6 +8,7 @@ It's not quite a competitor for LiChess ;)
 The Web App is, in the first place, a showcase for the easy integration of Web technology into the jose framework.
 You may, for instance, use the jose Desktop App to manage files, set up lot's of style info, then publish the data to the web using the jose Web App.
 
+See also https://peteschaefer.github.io/jose/servlet.html with some ancient screen shots.
 
 #### Setting up the Web App
 
