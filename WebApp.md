@@ -13,9 +13,18 @@ You may, for instance, use the jose Desktop App to manage files, set up lot's of
 
 ##### Using a Docker Container
 
+is the easiest way to get the jose WebApp running
+
+* get the Dockerfile from
+* the Dockerfile is based on a pretty straightforward AWS Linux installation.
+* if you need to run it on different platform, you probably have to do some editing
+* create an image using your preferred docker software (like podman,...)
+* start the image. Make sure to expose port 8080 for the Web server
+
 ##### Deploying a WAR file
 
-...to a Jakarta server. Simply copy `jose.war` to the in-folder of your server.
+* just follow the instruction in the docker file, and adjust them for your needs
+
 
 Usually ... a `*.war` is meant to be a self-contained thingy. Not so in this case.
 In addition, you need an installation of the jose Desktop. A few bits of information need to be passed through environment variables, like so:
