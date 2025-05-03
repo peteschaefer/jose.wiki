@@ -26,7 +26,12 @@ is the easiest way to get the jose WebApp running
 
 * see your Cloud providers instructions
 * here are, e.g., the instructions for AWS: https://docs.aws.amazon.com/AmazonECR/latest/userguide/Podman.html
-
+  * setting up all the AWS stuff is a bit of work, but instructive, you need to:
+  * create an image with docker (or podman)
+  * upload it to AWS container registry
+  * set up an Cloud cluster and service that uses the uploaded image
+  * don't forget to expose port 8080 in the image, and in the Security Group
+* if all is set and done, you have a jose Database in the cloud; like this one: http://3.65.11.92:8080/jose
 
 ##### Deploying a WAR file
 
