@@ -19,8 +19,14 @@ is the easiest way to get the jose WebApp running
 * get the Dockerfile from https://github.com/peteschaefer/jose/raw/refs/heads/main/web/Dockerfile
 * the Dockerfile is based on a pretty straightforward AWS Linux installation.
 * if you need to run it on different platform, you probably have to do some editing
-* create an image using your preferred docker software (like podman,...)
+* create an image using your preferred container software (like docker, podman,...)
 * start the image. Make sure to expose port 8080 for the Web server
+
+##### Pushing the image to the Cloud
+
+* see your Cloud providers instructions
+* here are, e.g., the instructions for AWS: https://docs.aws.amazon.com/AmazonECR/latest/userguide/Podman.html
+
 
 ##### Deploying a WAR file
 
