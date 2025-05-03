@@ -23,12 +23,12 @@ is the easiest way to get the jose WebApp running
 
 ##### Deploying a WAR file
 
-* get it from 
+* get it from https://github.com/peteschaefer/jose/releases/download/Latest/jose.war
 * just follow the instruction in the docker file, and adjust them for your needs
 
 
 Usually ... a `*.war` is meant to be a self-contained thingy. Not so in this case.
-In addition, you need an installation of the jose Desktop. A few bits of information need to be passed through environment variables, like so:
+In addition, you need an installation of the jose Desktop App. A few bits of information need to be passed through environment variables, like so:
 ````
 set jose_workdir=...   # path to the jose Desktop folder, e.g. C:\Program Files\jose, or whichever place you chose>
 set jose_db=MySQL-standalone  # this is the very same database that powers the Desktop App, too
