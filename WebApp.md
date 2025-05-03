@@ -15,7 +15,7 @@ You may, for instance, use the jose Desktop App to manage files, set up lot's of
 
 is the easiest way to get the jose WebApp running
 
-* get the Dockerfile from
+* get the Dockerfile from https://github.com/peteschaefer/jose/raw/refs/heads/main/web/Dockerfile
 * the Dockerfile is based on a pretty straightforward AWS Linux installation.
 * if you need to run it on different platform, you probably have to do some editing
 * create an image using your preferred docker software (like podman,...)
@@ -23,6 +23,7 @@ is the easiest way to get the jose WebApp running
 
 ##### Deploying a WAR file
 
+* get it from 
 * just follow the instruction in the docker file, and adjust them for your needs
 
 
