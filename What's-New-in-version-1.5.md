@@ -129,10 +129,12 @@ This is a handy feature to play a set of training games from a specific opening 
 ##### Service Pack 1.5.6 #####
 * epxert [Database Setup](DBSetup); store your data on the local network, or in the cloud. 
 
-##### Outlook 1.5.7 #####
+##### Service Pack 1.5.7 #####
 * 'relaunch' the [Web App](WebApp).
-* use TrueType fonts in html pages (how I wish that would have been possible in 2005; would have saved me a lot of time).
+* use TrueType fonts in html pages
 
-##### Outlook 1.5.x #####
+##### Outlook #####
+* chapter titles when printing collections
+* game details auto-completion
 * trying to implement Undo in the game editor
 * (simplify printing workflow?)
