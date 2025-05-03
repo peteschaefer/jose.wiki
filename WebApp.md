@@ -30,9 +30,10 @@ is the easiest way to get the jose WebApp running
 
 ##### Deploying a WAR file
 
-* get it from https://github.com/peteschaefer/jose/releases/download/Latest/jose.war
-* just follow the instruction in the docker file, and adjust them for your needs
+alternatively, you can do it the old-school way by deploying the file `jose.war` to an Jakarta EE server.
+The docker image, above, comes with Tomcat, but there are some more.
 
+* get war file from https://github.com/peteschaefer/jose/releases/download/Latest/jose.war
 
 Usually ... a `*.war` is meant to be a self-contained thingy. Not so in this case.
 In addition, you need an installation of the jose Desktop App. A few bits of information need to be passed through environment variables, like so:
@@ -47,13 +48,16 @@ Then just drop in the WAR-File:
 cp jose.war .../apache-tomcat/.../webapps
 `````
 
+* just follow the instruction in the docker file, and adjust them for your needs
+
+
 ##### Testing
 
-See that everything is running by directing your browser to
-`https://localhost:8080/jose`
+See that everything is running by directing your browser to `https://localhost:8080/jose`
 
 Some diagnostic info can be found on `https://localhost:8080/jose/snoop.jsp`
 
+Use the `Upload` button to copy data into the database. Then refresh `localhost:8080/jose`. 
 
 ##### Connecting to a different database
 
