@@ -2,7 +2,12 @@
 
 * Download the appropriate package for Windows, macOS, resp. Linux.
 * Download the latest patch package
-* Unpack both Zip files into a directory of your choice
+* Unpack both Zip files into a directory of your choice, e.g.
+```
+unzip jose-152-windows.zip -d .
+unzip -o jose-157-patch.zip -d jose
+```
+
 * Run:
     - `jose.exe` on Windows
     - `jose.sh`on Linux
