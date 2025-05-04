@@ -31,7 +31,7 @@ is the easiest way to get the jose WebApp running
   * upload it to AWS container registry
   * set up an Cloud cluster and service that uses the uploaded image
   * don't forget to expose port 8080 in the image, and in the Security Group
-* if all is set and done, you have a jose Database in the cloud; like this one: http://3.65.11.92:8080/jose
+* if all is set and done, you have a jose Database in the cloud; like this one: http://3.122.55.46:8080/jose
 
 ##### Deploying a WAR file
 
