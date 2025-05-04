@@ -44,7 +44,7 @@ If you have a more powerful setup, you should use that one!
 <img src="images/Lichess.png"/>
 
 * it is not enabled by default: go to Edit, Options (F9), 'Opening Books' tab, check 'Lichess Opening Explorer'.
-* push the analysis button ![Bildschirmfoto vom 2025-01-21 08-44-06.png](images/bolt.png). During the opening phase, the button toggles between opening book and engine analysis.
+* push the analysis button. During the opening phase, the button toggles between opening book and engine analysis.
 * top games are listed for popular variations. Click to download the game.
 * color transpositions are detected 
 
