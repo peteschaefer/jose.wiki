@@ -132,6 +132,7 @@ This is a handy feature to play a set of training games from a specific opening 
 ##### Service Pack 1.5.7 #####
 * 'relaunch' the [Web App](WebApp).
 * use TrueType fonts in html pages
+* built for Linux on Arm64
 
 ##### Outlook #####
 * chapter titles when printing collections
