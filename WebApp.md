@@ -43,10 +43,10 @@ The docker image, above, comes with Tomcat, but there are some more.
 Usually ... a `*.war` is meant to be a self-contained thingy. Not so in this case.
 In addition, you need an installation of the jose Desktop App. A few bits of information need to be passed through environment variables, like so:
 ````
-set jose_workdir=...   # path to the jose Desktop folder, e.g. C:\Program Files\jose, or whichever place you chose>
-set jose_db=MySQL-standalone  # this is the very same database that powers the Desktop App, too
-set jose_db_port=3306  # database port number; useful for connecting from the outside
-set jose_splash=off    # tells the Web App that's it is "headless"
+export jose_workdir=...   # path to the jose Desktop folder, e.g. C:\Program Files\jose, or whichever place you chose>
+export jose_db=MySQL-standalone  # this is the very same database that powers the Desktop App, too
+export jose_db_port=3306  # database port number; useful for connecting from the outside
+export jose_splash=off    # tells the Web App that's it is "headless"
 ```` 
 Then just drop in the WAR-File:
 `````
