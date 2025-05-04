@@ -50,7 +50,8 @@ set jose_splash=off    # tells the Web App that's it is "headless"
 ```` 
 Then just drop in the WAR-File:
 `````
-cp jose.war .../apache-tomcat/.../webapps
+cp jose.war .../apache-tomcat/webapps
+../apache-tomcat/bin/catalina.sh run&
 `````
 
 * just follow the instruction in the docker file, and adjust them for your needs
