@@ -134,6 +134,10 @@ This is a handy feature to play a set of training games from a specific opening 
 * use TrueType fonts in html pages
 * built for Linux on Arm64
 
+##### Service Pack 1.5.8 #####
+* ready for [Lumbra's Gigabase](https://lumbrasgigabase.com/en/), a 16 million games database
+* download [here](https://github.com/peteschaefer/jose/releases/tag/initial)
+
 ##### Outlook #####
 * chapter titles when printing collections
 * game details auto-completion
