@@ -141,6 +141,6 @@ This is a handy feature to play a set of training games from a specific opening 
 ##### Outlook #####
 * search pawn structures
 * chapter titles when printing collections
-* game details auto-completion
+* game details auto-completion and bulk edit
 * trying to implement Undo in the game editor
 * (simplify printing workflow?)
