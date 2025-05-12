@@ -135,12 +135,13 @@ This is a handy feature to play a set of training games from a specific opening 
 * built for Linux on Arm64
 
 ##### Service Pack 1.5.8, 1.5.9 #####
-* ready for [Lumbra's Gigabase](https://lumbrasgigabase.com/en/), a 16 million games database
-* download [here](https://github.com/peteschaefer/jose/releases/tag/initial)
+* ready for [Lumbra's Gigabase](https://lumbrasgigabase.com/en/), a **16 million** games database
+* download it [here](https://github.com/peteschaefer/jose/releases/tag/initial)
 
-##### Outlook #####
+##### What could be next ? #####
+* improved position search
 * search pawn structures
 * chapter titles when printing collections
 * game details auto-completion and bulk edit
-* trying to implement Undo in the game editor
+* Undo in the game editor
 * (simplify printing workflow?)
