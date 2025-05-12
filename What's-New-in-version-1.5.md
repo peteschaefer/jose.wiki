@@ -147,5 +147,7 @@ This is a handy feature to play a set of training games from a specific opening 
 * (simplify printing workflow?)
 ---
 
-If you have feature ideas, or complaints, feel free to drop a comment in the [Discussions](https://github.com/peteschaefer/jose/discussions) section. Bug reports go to the [Issues](https://github.com/peteschaefer/jose/issues) page.
+If you have feature ideas, or complaints, feel free to drop a comment in the [Discussions](https://github.com/peteschaefer/jose/discussions) section. 
+
+Bug reports go to the [Issues](https://github.com/peteschaefer/jose/issues) page.
 
