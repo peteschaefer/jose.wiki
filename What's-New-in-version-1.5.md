@@ -145,3 +145,7 @@ This is a handy feature to play a set of training games from a specific opening 
 * game details auto-completion and bulk edit
 * Undo in the game editor
 * (simplify printing workflow?)
+---
+
+If yo have feature ideas, or complaints, feel free to drop a comment in the [Discussions](https://github.com/peteschaefer/jose/discussions) section.
+
