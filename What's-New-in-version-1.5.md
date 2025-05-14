@@ -134,13 +134,13 @@ This is a handy feature to play a set of training games from a specific opening 
 * use TrueType fonts in html pages
 * built for Linux on Arm64
 
-##### Service Pack 1.5.8, 1.5.9 #####
+##### Service Pack 1.5.8 .. 1.5.10 #####
 * ready for [Lumbra's Gigabase](https://lumbrasgigabase.com/en/), a **16 million** games database
 * download it [here](https://github.com/peteschaefer/jose/releases/tag/initial)
 
 ##### What could be next ? #####
 * improved position search
-* search pawn structures
+* search pawn structures, material balance
 * chapter titles when printing collections
 * game details auto-completion and bulk edit
 * Undo in the game editor
