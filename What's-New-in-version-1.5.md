@@ -137,10 +137,10 @@ This is a handy feature to play a set of training games from a specific opening 
 ##### Service Pack 1.5.8 .. 1.5.10 #####
 * ready for [Lumbra's Gigabase](https://lumbrasgigabase.com/en/), a **16 million** games database
 * download it [here](https://github.com/peteschaefer/jose/releases/tag/initial)
+* searching for a specific position takes around 10 seconds (which is pretty fast for 16 million games, I assume)
 
 ##### What could be next ? #####
-* improved position search
-* search pawn structures, material balance
+* more position search options (pawn structure, material patterns, ...)
 * chapter titles when printing collections
 * game details auto-completion and bulk edit
 * Undo in the game editor
