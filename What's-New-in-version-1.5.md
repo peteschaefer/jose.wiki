@@ -137,7 +137,7 @@ This is a handy feature to play a set of training games from a specific opening 
 ##### Service Pack 1.5.8 .. 1.5.10 #####
 * ready for [Lumbra's Gigabase](https://lumbrasgigabase.com/en/), a **16 million** games database
 * download it [here](https://github.com/peteschaefer/jose/releases/tag/initial)
-* importing the file is a bit longish (allow for 90 minutes or more); but once you have it in your local databases, searches are *blazingly* fast (*)
+* importing the file is a bit longish (allow for 90 minutes or more); but once you have it in your local database, searches are *blazingly* fast (*)
 * searching for a specific position takes around 10 seconds; which is pretty good for 16 million records, I assume.
 
 (*) Well, most of the time. If a search is actually slow, MySQL came up with a poor query plan; we are working on it :)
