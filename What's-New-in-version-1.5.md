@@ -140,7 +140,7 @@ This is a handy feature to play a set of training games from a specific opening 
 * importing the file is a bit longish (allow for 90 minutes or more); but once you have it in your local database, searches are *blazingly* fast (*)
 * searching for a specific position takes around 10 seconds; which is pretty good for 16 million records, I assume.
 
-(*) Well, most of the time. If a search is actually slow, MySQL came up with a poor query plan; we are working on it :)
+<sub>(*) Well, most of the time. If a search is actually slow, MySQL came up with a poor query plan; we are working on it :)</sub>
 
 ##### Service Pack 1.5.11 #####
 * fixes a longstanding bug in the Windows version
