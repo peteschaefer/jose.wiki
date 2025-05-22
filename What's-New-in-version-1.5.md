@@ -143,6 +143,7 @@ This is a handy feature to play a set of training games from a specific opening 
 (*) Well, most of the time. If a search is actually slow, MySQL came up with a poor query plan; we are working on it :)
 
 ##### Service Pack 1.5.11 #####
+* fixes a longstanding bug in the Windows version
 * upgrade PDF printing library to Apache FOP 2.11
 * experimental and somewhat hidden: RTF file export. <br>
  Choose File / Save As... / PDF and then replace the file suffix with, say, ChessGame **.rtf**
