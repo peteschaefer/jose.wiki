@@ -142,6 +142,13 @@ This is a handy feature to play a set of training games from a specific opening 
 
 (*) Well, most of the time. If a search is actually slow, MySQL came up with a poor query plan; we are working on it :)
 
+##### Service Pack 1.5.11 #####
+* upgrade PDF printing library to Apache FOP 2.11
+* experimental and somewhat hidden: RTF file export. <br>
+ Choose File / Save As... / PDF and then replace the file suffix with, say, ChessGame **.rtf**
+   * layout quality of RTF files is not up to par with PDF, but you can *edit* them
+   * figurine fonts need to be installed system-wide (b/c RTF can not "embed" fonts)
+
 ##### What could be next ? #####
 * more position search options (pawn structure, material patterns, annotations ...)
 * chapter titles when printing collections
