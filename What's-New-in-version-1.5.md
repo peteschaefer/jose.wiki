@@ -151,6 +151,7 @@ This is a handy feature to play a set of training games from a specific opening 
    * figurine fonts need to be installed system-wide (b/c RTF can not "embed" fonts)
 
 ##### What could be next ? #####
+* modernizing the database backend. It runs on an *ancient* MySQL version. MariaDB looks like a better choice.
 * more position search options (pawn structure, material patterns, annotations ...)
 * chapter titles when printing collections
 * game details auto-completion and bulk edit
