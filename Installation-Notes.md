@@ -44,8 +44,12 @@ unzip -o jose-157-patch.zip -d jose
 
 #### 4. Adding Games ####
 
-There are some game collections for download (10.000 games, 500.000 games, 1.7 million games).
-You are free to add games from any PGN (portable game notation) file.
+* There are some game collections for download (10.000 games, 500.000 games, 1.7 million games).
+* You are free to add games from any PGN (portable game notation) file.
+
+* Lumbra's Gigabase is a huge database with 16 million games, incluing very recent ones.
+Importing the file takes quite some time (allow for 90 minutes or more) and space (11 GB), but after the file is imported, 
+working with the database is easy. At least that's how it should be.
 
 
 #### Shooting Trouble with Hi-DPI Displays ####
