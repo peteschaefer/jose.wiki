@@ -150,8 +150,11 @@ This is a handy feature to play a set of training games from a specific opening 
    * layout quality of RTF files is not up to par with PDF, but you can *edit* them
    * figurine fonts need to be installed system-wide (b/c RTF can not "embed" fonts)
 
+#### (Service Pack 1.5.12) ####
+* not much new to see in the GUI
+* revised backend for position search, laying the groundwork for upcoming features.
+
 ##### What could be next ? ##### 
-* more position search options (pawn structure, material patterns, annotations ...)
 * implement position search in C++, based on mariadb source code
 * modernizing the database backend. It runs on an *ancient* MySQL version. <br>
   MariaDB looks like a better choice & is largely compatible.
