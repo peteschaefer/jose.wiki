@@ -152,6 +152,8 @@ This is a handy feature to play a set of training games from a specific opening 
 
 ##### Service Pack 1.5.12 .. 1.5.13 #####
 * search for pawn structures, or pawn subsets
+* I'd like to implement more positional search features, and want to hear from *you*: 
+  what's useful? Please [discuss](https://github.com/peteschaefer/jose/discussions/6).
 
 ##### What could be next ? ##### 
 * implement position search in C++, based on mariadb source code
