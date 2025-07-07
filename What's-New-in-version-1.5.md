@@ -150,7 +150,7 @@ This is a handy feature to play a set of training games from a specific opening 
    * layout quality of RTF files is not up to par with PDF, but you can *edit* them
    * figurine fonts need to be installed system-wide (b/c RTF can not "embed" fonts)
 
-##### Service Pack 1.5.12 .. 1.5.13 #####
+##### Service Pack 1.5.12 .. 1.5.14 #####
 * search for pawn structures, or pawn subsets
 * I'd like to implement more positional search features, and want to hear from *you*: 
   what's useful? Please [discuss](https://github.com/peteschaefer/jose/discussions/6).
