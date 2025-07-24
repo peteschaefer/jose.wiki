@@ -155,12 +155,15 @@ This is a handy feature to play a set of training games from a specific opening 
 * I'd like to implement more positional search features, and want to hear from *you*: 
   what's useful? Please [discuss](https://github.com/peteschaefer/jose/discussions/6).
 
+##### Service Pack 1.5.15 #####
+* auto-completion / auto-suggestion in various input fields: player, event, site, opening.  
+
 ##### What could be next ? ##### 
-* implement position search in C++, based on mariadb source code
+* implement position search in C++
+* game details bulk edit
 * modernizing the database backend. It runs on an *ancient* MySQL version. <br>
   MariaDB looks like a better choice & is largely compatible.
 * chapter titles when printing collections
-* game details auto-completion and bulk edit
 * Undo in the game editor
 * (simplify printing workflow?)
 ---
