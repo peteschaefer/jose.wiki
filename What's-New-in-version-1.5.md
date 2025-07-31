@@ -161,8 +161,8 @@ This is a handy feature to play a set of training games from a specific opening 
 ##### What could be next ? ##### 
 * implement position search in C++
 * game details bulk edit
-* modernizing the database backend. It runs on an *ancient* MySQL version. <br>
-  MariaDB looks like a better choice & is largely compatible.
+* modernizing the database backend. <br>
+  Newer versions of MySQL and MariaDB are available, but are they *actually* useful?
 * chapter titles when printing collections
 * Undo in the game editor
 * (simplify printing workflow?)
