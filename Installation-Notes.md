@@ -22,19 +22,19 @@ unzip -o jose-157-patch.zip -d jose
 * Linux: when starting jose.sh for the first time, a desktop file jose.desktop will be created.
   Copy it to /usr/share/applications, if you like.
 
-#### 2. Setting up Leela ####
+#### 2. Setting up Leela Chess Zero ####
 
-* the bundled version comes with rather minimal hardware requirements
-* if you have a somewhat decent GPU at your disposal, you should consider upgrading Lc0 by:
-    * choosing an appropriate executable (see [lczero.org/play/download](https://lczero.org/play/download/))
-    * a more powerful neural network (see [lczero.org/play/networks/bestnets]
+The bundled version comes with rather minimal hardware requirements. If you have a somewhat decent GPU at your disposal, you should consider upgrading Lc0 by:
+
+* choosing an appropriate executable (see [lczero.org/play/download](https://lczero.org/play/download/))
+* a more powerful neural network (see [lczero.org/play/networks/bestnets]
 (https://lczero.org/play/networks/bestnets/))
-    * Mac users can install Lc0 conveniently using homebrew:
-        - `brew install lc0`
-        - in jose, press F9, update the program path to `/opt/homebrew/bin/lc0`
-    * Linux users have more work to do: [README.md](https://github.com/LeelaChessZero/lc0/blob/master/README.md#building-and-running-lc0)
+* Mac users can install Lc0 conveniently using homebrew:
+    - `brew install lc0`
+    - in jose, press F9, update the program path to `/opt/homebrew/bin/lc0`
+* Linux users have more work to do: [README.md](https://github.com/LeelaChessZero/lc0/blob/master/README.md#building-and-running-lc0)
 
-#### 3. Upgrading from an Old Version
+#### 3. Upgrading the Database from an Old Version
 
 * backup the existing `database` directory. It's a good idea to make such backups regularly.
 * backup engine configurations `config/lc0.xml`, `config/stockfish.xml` etc.
