@@ -29,7 +29,9 @@ unzip -o jose-157-patch.zip -d jose
     * choosing an appropriate executable (see [lczero.org/play/download](https://lczero.org/play/download/))
     * a more powerful neural network (see [lczero.org/play/networks/bestnets]
 (https://lczero.org/play/networks/bestnets/))
-    * Mac users can install Lc0 conveniently using: `brew install lc0`
+    * Mac users can install Lc0 conveniently using homebrew:
+        - `brew install lc0`
+        - in jose, press F9, update the program path to `/opt/homebrew/bin/lc0`
     * Linux users have more work to do: [README.md](https://github.com/LeelaChessZero/lc0/blob/master/README.md#building-and-running-lc0)
 
 #### 3. Upgrading from an Old Version
