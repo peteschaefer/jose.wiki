@@ -11,7 +11,9 @@ unzip -o jose-157-patch.zip -d jose
 * Run:
     - `jose.exe` on Windows
     - `jose.sh`on Linux
-    - double click 'jose' app on macOS; if necessary, allow Gatekeeper access through `xattr -d com.apple.quarantine /Applications/jose.app`
+    - double click 'jose' app on macOS
+         - if necessary, allow Gatekeeper access through `xattr -d com.apple.quarantine /Applications/jose.app`<br>
+           (why then is jose not signed for Gatekeeper? because this is a hobby project and I don't want to pay Apple)
 
 * when starting for the first time, jose will ask you to create a fresh database. Click `Create`.
 * Leela and Stockfish are pre-installed to be used as analysis and playing engines. 
